@@ -1,17 +1,17 @@
 ## List of packages for this dots
 - Window Manager --- hyprland (duh)
-- Status Bar --- waybar
-- App Launcher --- rofi
+- Status Bar --- ags
+- App Launcher --- ags
 - Screenshot --- grim, slurp, swappy
 - Terminal --- kitty and alacritty
 - Font --- jetbrains, fira code
 - clipboard manager --- cliphist
-- Notification --- dunst swaync (from v2.2.2)
+- Notification --- ags
 - Media Player --- mpv
-- Lock Screen --- swaylock-effects
+- Lock Screen --- hyprlock
 - gtk-settings --- nwg-look
 - qt-apps theming --- qt5ct & kvantum
-- Color Pallete Generator --- pywal
+- Color Pallete Generator --- pywal and matugen
 - Polkit --- polkit-gnome or polkit-kde. (but preferred polkit-gnome as kde pull lots of plasma stuff)
 - Logout/Powermenu --- wlogout
 ## Additional packages / apps
@@ -21,8 +21,8 @@
 - swayidle
 - wlsunset
 ## Optional
-- File Manager - Thunar
-- Shell --- zsh + oh-my-zsh
+- File Manager - Nautilus
+- Shell --- zsh + oh-my-zsh + starship
 - Theme --- Tokyo-Night GTK Themes and icons + Bibata Modern Cursor
 - Bluetooth --- Bluez, blueman
 - misc --- pokemon-colorscripts
